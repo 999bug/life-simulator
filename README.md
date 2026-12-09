@@ -29,6 +29,7 @@
 - ⚡ **30 秒过完一生**：快速模拟自动随机选择；也可选精简（约 15–30 分钟）或沉浸（全部 752 个事件，1.5–3 小时）。
 - 🔑 **每日 / 每周 / 种子挑战**：日期或种子决定同一局，和好友玩同一手牌，比评分、比结局。
 - 📲 **PWA 离线可玩**：安装到桌面后断网也能玩，事件数据纳入 Service Worker 预缓存。
+- 🎨 **70 张「阶段 × 分类」场景背景**：每个事件都有对应画面，同一话题在童年 / 青年 / 中年 / 老年呈现不同场景；场景由事件数据自动生成，新增事件即自动补齐。
 - 🏆 **可选排行榜**：每日 / 每周 / 种子榜全球同榜；排行榜后端未启用时，单机体验不受影响。
 
 ## 🧭 玩法地图
@@ -173,7 +174,7 @@ npm run preview  # 本地预览构建产物
 | `npm run preview` | 预览生产构建产物 |
 | `npm run build:events` | 从 `script/chiled.json` 重新生成 `public/events.json` |
 | `npm run gen:scenes` | 按事件数据生成「阶段 × 分类」场景背景 |
-| `npm test` | 数据工具 + 引擎测试（191 个用例） |
+| `npm test` | 数据工具 + 引擎测试（225 个用例） |
 | `npm run test:ui` | UI 组件测试（Vitest，121 个用例） |
 | `node script/stats.mjs` | 事件数据看板（密度 / 分类 / flag 配对 / 空缺报告） |
 | `node --experimental-strip-types script/sim-balance.ts 500` | 500 局平衡审计（属性归零率 / 享年 / 结局分布） |
@@ -212,7 +213,7 @@ life-simulator/
 ## 🧪 测试
 
 ```bash
-npm test         # 数据工具 + 引擎测试：191 个用例
+npm test         # 数据工具 + 引擎测试：225 个用例
 npm run test:ui  # UI 组件测试：121 个用例（Vitest）
 ```
 
